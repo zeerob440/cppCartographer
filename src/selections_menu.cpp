@@ -125,20 +125,20 @@ using namespace std;
         
            while (true){
             cout << "Enter 'a' to view dog value " << "Enter 'b to view dog value via pointer. "
-            << "Enter 'c' to view dog memeory address by reference. " << "Or press any other key to exit." << "\n";
+            << "Enter 'c' to view dog memory address by reference. " << "Or press any other key to exit." << "\n";
             char in; 
             cin >> in;
 
             if (in == 'a') {
-                // cout value of dog, "Rico"
+              
                 cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
             }
             else if (in == 'b') {
-                //cout "Rico" via pointer and dereference operator.
-                cout << "*dog_pointer: " << dog_pointer << "\n";
+                
+                cout << "*dog_pointer: " << *dog_pointer << "\n";
             }
             else if (in == 'c'){
-                // cout hex memory address of where var dog is stored with reference operator
+                
                 cout << "Memory address of &dog: " << &memory_dog << "\n";
             }
             else{
@@ -150,7 +150,11 @@ using namespace std;
             returns a memory address of a var in hexidecimal.
             
             DEREFERENCE OPERATOR * syntax *pointerVarName = &varname
-            
+
+            NOTE: pointers should always be declared as dataType *ptrName = nullptr;
+            pointers should be initialzed on declaration.
+            an uninitialized pointer can cause undefined behavior
+
             returns a value stored in a referenced var memory address, works a bit like a cursor.
 
         )";
@@ -176,7 +180,7 @@ using namespace std;
             }
             else if (in == 'b') {
                 //cout "Rico" via pointer and dereference operator.
-                cout << "*dog_pointer: " << dog_pointer << "\n";
+                cout << "*dog_pointer: " << *dog_pointer << "\n";
             }
             else if (in == 'c'){
                 // cout hex memory address of where var dog is stored with reference operator
