@@ -57,6 +57,7 @@ using namespace std;
             << in_mem << endl; 
 
         abc();
+       
 
     }
 
@@ -108,8 +109,86 @@ using namespace std;
         }
 
         abc();
+    }
 
-        //TODO add if/elif/else lesson
+    void if_elif_else() {
+
+        string if_elif_elsel = R"(
+        IF ELSE IF ELSE WITH DEREFERENCE OPERATOR INTRO
+
+        For review an IF/ELSE IF/ELSE block only executes the first true condition. We will use the below
+        code for the lesson.
+
+        string dog = "Rico";
+        string *dog_pointer = &dog; 
+        string &memory_dog = dog;
+        
+           while (true){
+            cout << "Enter 'a' to view dog value " << "Enter 'b to view dog value via pointer. "
+            << "Enter 'c' to view dog memeory address by reference. " << "Or press any other key to exit." << "\n";
+            char in; 
+            cin >> in;
+
+            if (in == 'a') {
+                // cout value of dog, "Rico"
+                cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
+            }
+            else if (in == 'b') {
+                //cout "Rico" via pointer and dereference operator.
+                cout << "*dog_pointer: " << dog_pointer << "\n";
+            }
+            else if (in == 'c'){
+                // cout hex memory address of where var dog is stored with reference operator
+                cout << "Memory address of &dog: " << &memory_dog << "\n";
+            }
+            else{
+                break;
+            }
+        }
+            REFERENCE OPERATOR & syntax: &varname
+
+            returns a memory address of a var in hexidecimal.
+            
+            DEREFERENCE OPERATOR * syntax *pointerVarName = &varname
+            
+            returns a value stored in a referenced var memory address, works a bit like a cursor.
+
+        )";
+
+        cout << if_elif_elsel<< "\n";
+
+        // dog
+        string dog = "Rico";
+        // dereference operator that point to the memory address 'Rico' is stored, uses address to output value 'Rico'
+        string *dog_pointer = &dog; 
+        // out puts memory address of dog
+        string &memory_dog = dog;
+
+        while (true){
+            cout << "Enter 'a' to view dog value " << "Enter 'b to view dog value via pointer. "
+            << "Enter 'c' to view dog memory address by reference. " << "Or press any other key to exit." << "\n";
+            char in; 
+            cin >> in;
+
+            if (in == 'a') {
+                // cout value of dog, "Rico"
+                cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
+            }
+            else if (in == 'b') {
+                //cout "Rico" via pointer and dereference operator.
+                cout << "*dog_pointer: " << dog_pointer << "\n";
+            }
+            else if (in == 'c'){
+                // cout hex memory address of where var dog is stored with reference operator
+                cout << "Memory address of &dog: " << &memory_dog << "\n";
+            }
+            else{
+                break;
+            }
+        }
+       
+        abc();
+
     }
 
 // submenu for selections
@@ -151,7 +230,7 @@ void selections_menu() {
             if_else();
         }
         if (dec_selection == 3) {
-            //if_else_if_else();
+            if_elif_else();
         }    
         if (dec_selection == 4){
             //map_lessons();
