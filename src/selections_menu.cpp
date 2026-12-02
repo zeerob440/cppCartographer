@@ -243,7 +243,7 @@ using namespace std;
         })";
 
         // cout first half of lesson.
-        cout << casel << endl << "\n";
+        cout << casel << "\n";
         abc();
 
         string casel2 = R"(
@@ -275,17 +275,15 @@ using namespace std;
         else {cout << "ENTER ONE CHARACTER!" << endl << "\n";}
         }
         }
-
-        Let's try it!
         )";
         
-        cout << casel2 << endl << "\n";
+        cout << casel2 << "\n";
         abc();
 
         while (true){
 
         cout << "Enter 'a' to execute case 'a', 'b' to execute case 'b', 'c' to exit," <<
-        " or anything else to exit lesson";
+        " or anything else to exit lesson" << "\n";
         string case_sel; 
         getline(cin, case_sel);
 
