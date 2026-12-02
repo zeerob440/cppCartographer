@@ -176,23 +176,25 @@ using namespace std;
                 if (in == 'a') {
                 // cout value of dog, "Rico"
                 cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
+                abc();
                 break;
                 }
                 else if (in == 'b') {
                 //cout "Rico" via pointer and dereference operator.
                 cout << "*dog_pointer: " << *dog_pointer << "\n";
+                abc();
                 break;
                 }
                 else if (in == 'c'){
                 // cout hex memory address of where var dog is stored with reference operator
                 cout << "Memory address of &dog: " << &memory_dog << "\n";
+                abc();
                 break;
                 }
                 else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";
                 continue;}
             }
             else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";}
-        abc();
         }
     }
 
