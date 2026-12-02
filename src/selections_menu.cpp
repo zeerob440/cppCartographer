@@ -182,25 +182,133 @@ using namespace std;
                 char in = string_in[0];
                 if (in == 'a') {
                 // cout value of dog, "Rico"
-                cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
+                cout << "cout string dog = \"RICO\"" << " is: " << dog << endl << "\n";
                 }
                 else if (in == 'b') {
                 //cout "Rico" via pointer and dereference operator.
-                cout << "*dog_pointer: " << *dog_pointer << "\n";
+                cout << "*dog_pointer: " << *dog_pointer << endl << "\n";
                 }
                 else if (in == 'c'){
                 // cout hex memory address of where var dog is stored with reference operator
-                cout << "Memory address of &dog: " << &memory_dog << "\n";
+                cout << "Memory address of &dog: " << &memory_dog << endl << "\n";
                 }
                 else if (in == 'x'){
                     // exits loop
                     cout << "EXITING LESSON" << "\n";
                     break;
                 }
-                else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";
-                continue;}
+                else { cout << "INVALID INPUT!" << endl << "\n";
+                    continue;}
             }
             else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";}
+        }
+        cout << "THIS CONCLUDES THIS MODULE" << endl << "\n";
+    }
+
+    // daughter function of selections_menu.
+    void case_lessons(){
+
+        string casel = R"(
+        CASE STRUCTURES
+        
+        Case structures are useful selections that function similar to if/elif/else
+        blocks. That is, only the true condition executes.
+
+        case structures must have a 'break' in them to exit, otherwise the
+        program will enter what is know as "FALLTHROUGH". 
+
+        FALLTHROUGH is: WHEN 'break' IS NOT ADDED TO THE CASES, ALL CASES 
+        AFTER A MATCH WILL EXECUTE.
+        
+        A "default" case should be added to the block, 
+        treat it as a else statement such that "do this if all else fails".
+        
+        NOTE: The switch condition can be a runtime var, however, cases and default must be 
+        a compile time constants.
+        
+        SYNTAX:
+        
+        switch (runTimeValue){
+        case caseCondition:
+            doSomething();
+            break;
+        case caseCondition:
+            break;
+        default:
+            worksLikeElse();
+            break; 
+        }
+   
+        Let's try it! 
+        })";
+
+        // cout first half of lesson.
+        cout << casel << endl << "\n";
+        abc();
+
+        string casel2 = R"(
+        We will be working with this code:
+
+        while (true){
+
+        cout << "Enter 'a' to execute case 'a', 'b' to execute case 'b', 'c' to exit," <<
+        " or anything else to exit lesson";
+        string case_sel; 
+        getline(cin, case_sel);
+
+        if (case_sel.size() == 1){
+            char case_char = case_sel[0];
+
+            switch (case_char){
+                case 'a':
+                    cout << "You selected case 'a'" << endl << "\n";
+                    break;
+                case 'b':
+                    cout << "You selected case 'b'" << endl << "\n";
+                    break;
+                default:{cout << "DEFAULT CASE EXECUTED. " << "EXITING CASE STRUCTURE!" 
+                    << endl << "\n";
+                        return;
+                        }
+            }
+        }
+        else {cout << "ENTER ONE CHARACTER!" << endl << "\n";}
+        }
+        }
+
+        Let's try it!
+        )";
+        
+        cout << casel2 << endl << "\n";
+        abc();
+
+        while (true){
+
+        cout << "Enter 'a' to execute case 'a', 'b' to execute case 'b', 'c' to exit," <<
+        " or anything else to exit lesson";
+        string case_sel; 
+        getline(cin, case_sel);
+
+        if (case_sel.size() == 1){
+            char case_char = case_sel[0];
+
+            switch (case_char){
+                case 'a':
+                    cout << "You selected case 'a'" << endl << "\n";
+                    // inside a switch, does not break while loop
+                    // instead break in this context prevents fallthrough.
+                    // cases should always have a break to prevent fallthrough.
+                    break;
+                case 'b':
+                    cout << "You selected case 'b'" << endl << "\n";
+                    break;
+                default:{cout << "DEFAULT CASE EXECUTED. " << "EXITING CASE STRUCTURE!" 
+                    << endl << "\n";
+                        return;
+                        }
+            }
+        }
+        else {cout << "ENTER ONE CHARACTER!" << endl << "\n";}
         }
     }
 
@@ -217,7 +325,7 @@ void selections_menu() {
         1 = IF/IF LESSON
         2 = IF/ELSE IF LESSON
         3 = IF/ELSE IF/ELSE LESSON
-        4 = COLLECTION DATAYPE: MAP)";
+        4 = CASE STRUCTURE LESSON)";
 
         cout << s_main_menu << endl;
         
@@ -246,7 +354,7 @@ void selections_menu() {
             if_elif_else();
         }    
         if (dec_selection == 4){
-            //map_lessons();
+            case_lessons();
         }
     }
   
