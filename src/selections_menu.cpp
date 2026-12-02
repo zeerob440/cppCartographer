@@ -120,28 +120,7 @@ using namespace std;
         string *dog_pointer = &dog; 
         string &memory_dog = dog;
         
-           while (true){
-            cout << "Enter 'a' to view dog value " << "Enter 'b to view dog value via pointer. "
-            << "Enter 'c' to view dog memory address by reference. " << "Or press any other key to exit." << "\n";
-            char in; 
-            cin >> in;
-
-            if (in == 'a') {
-              
-                cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
-            }
-            else if (in == 'b') {
-                
-                cout << "*dog_pointer: " << *dog_pointer << "\n";
-            }
-            else if (in == 'c'){
-                
-                cout << "Memory address of &dog: " << &memory_dog << "\n";
-            }
-            else{
-                break;
-            }
-        }
+          
             REFERENCE OPERATOR & syntax: &varname
 
             returns a memory address of a var in hexidecimal.
@@ -153,6 +132,34 @@ using namespace std;
             an uninitialized pointer can cause undefined behavior
 
             returns a value stored in a referenced var memory address, works a bit like a cursor.
+
+             while (true){
+            cout << "Enter 'a' to view dog value " << "Enter 'b to view dog value via pointer. "
+            << "Enter 'c' to view dog memory address by reference. " << "Or press 'x' key to exit." << "\n";
+            string string_in; 
+            getline(cin, string_in);
+
+            if (string_in.size() == 1){
+                char in = string_in[0];
+                if (in == 'a') {
+                cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
+                }
+                else if (in == 'b') {
+                
+                cout << "*dog_pointer: " << *dog_pointer << "\n";
+                }
+                else if (in == 'c'){
+                cout << "Memory address of &dog: " << &memory_dog << "\n";
+                }
+                else if (in == 'x'){
+                    cout << "EXITING LESSON" << "\n";
+                    break;
+                }
+                else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";
+                continue;}
+            }
+            else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";}
+        }
 
         )";
 
@@ -167,7 +174,7 @@ using namespace std;
 
         while (true){
             cout << "Enter 'a' to view dog value " << "Enter 'b to view dog value via pointer. "
-            << "Enter 'c' to view dog memory address by reference. " << "Or press any other key to exit." << "\n";
+            << "Enter 'c' to view dog memory address by reference. " << "Or press 'x' key to exit." << "\n";
             string string_in; 
             getline(cin, string_in);
 
@@ -176,20 +183,19 @@ using namespace std;
                 if (in == 'a') {
                 // cout value of dog, "Rico"
                 cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
-                abc();
-                break;
                 }
                 else if (in == 'b') {
                 //cout "Rico" via pointer and dereference operator.
                 cout << "*dog_pointer: " << *dog_pointer << "\n";
-                abc();
-                break;
                 }
                 else if (in == 'c'){
                 // cout hex memory address of where var dog is stored with reference operator
                 cout << "Memory address of &dog: " << &memory_dog << "\n";
-                abc();
-                break;
+                }
+                else if (in == 'x'){
+                    // exits loop
+                    cout << "EXITING LESSON" << "\n";
+                    break;
                 }
                 else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";
                 continue;}
