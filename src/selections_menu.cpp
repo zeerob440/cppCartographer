@@ -57,12 +57,9 @@ using namespace std;
             << in_mem << endl; 
 
         abc();
-       
-
     }
 
     void if_else(){
-        
         string if_elsel = R"(
         IF_ELSE LESSON
         
@@ -171,28 +168,30 @@ using namespace std;
         while (true){
             cout << "Enter 'a' to view dog value " << "Enter 'b to view dog value via pointer. "
             << "Enter 'c' to view dog memory address by reference. " << "Or press any other key to exit." << "\n";
-            char in; 
-            cin >> in;
+            string string_in; 
+            getline(cin, string_in);
 
-            if (in == 'a') {
+            if (string_in.size() == 1){
+                char in = string_in[0];
+                if (in == 'a') {
                 // cout value of dog, "Rico"
                 cout << "cout string dog = \"RICO\"" << " is: " << dog << "\n";
-            }
-            else if (in == 'b') {
+                }
+                else if (in == 'b') {
                 //cout "Rico" via pointer and dereference operator.
                 cout << "*dog_pointer: " << *dog_pointer << "\n";
-            }
-            else if (in == 'c'){
+                }
+                else if (in == 'c'){
                 // cout hex memory address of where var dog is stored with reference operator
                 cout << "Memory address of &dog: " << &memory_dog << "\n";
+                }
+                else{
+                    break;
+                }
             }
-            else{
-                break;
-            }
-        }
-       
+            else {cout << "ENTER 'a', 'b' OR 'c'" << "\n";}
         abc();
-
+        }
     }
 
 // submenu for selections

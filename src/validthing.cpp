@@ -52,23 +52,36 @@ bool validthing(int& user_selection) {
 // function for validating user input for chars
 char get_char() {
 
+    /*
+    takes a user string converts with getline(), slices the string and uses eezo,
+    converts eezo to user_char
+
+    It is best to use string as input and convert to char with getline(), 
+    this prevents buffer residue that could result in unexpected behavior. 
+    */
     while (true) {
     
     cout << "Enter A OR B to run code:" << endl;
-    char user_char;
-    cin >> user_char;
-
-    if (user_char == 'A') {
+    string user_string;
+    getline(cin, user_string);
+    
+    if (user_string.size() == 1){
+        // convert string to char
+        char user_char = user_string[0];
+    
+        if (user_char == 'A') {
         return user_char;
-    }
-    else if (user_char == 'B') {
-        return user_char;
-    }
-    else  {
-        cout << "INPUT A OR B!"<< "\n";
+        }
+        else if (user_char == 'B') {
+            return user_char;
+        }
+        else  {
+            cout << "INPUT A OR B!"<< "\n";
         continue;
-    } 
+        } 
     }
+    else {cout << "ENTER 'A' OR 'B'!" << "\n";}
+    }   
 }
 
 
