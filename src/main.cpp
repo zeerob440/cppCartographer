@@ -58,11 +58,10 @@ int main () {
         if (user_selection == 2) {
             cout << "NAVIGATING TO SELECTIONS MENU\n" << endl;
             selections_menu();
-        if (user_selection == 3){
-            cout << "NAVIGATING TO LOOPS MENU" << endl;
-            loops_menu();
         }
-            
+        if (user_selection == 3) {
+            cout << "NAVIGATING TO LOOPS MENU" << endl;
+            loops_menu();    
         }
         
     }
