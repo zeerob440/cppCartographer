@@ -4,13 +4,13 @@
 #include "../include/abc.hpp"
 using namespace std; 
 
-void loops_menu(){
+void loops_menu() {
 
     while(true) {
 
         cout << "WELCOME TO LOOPS!\n" << endl;
 
-        string s_main_menu =  R"(SELECTIONS MENU
+        string l_main_menu =  R"(SELECTIONS MENU
         SELECT A TOPIC FOR REVIEW
         0 = EXIT TO MAIN
         1 = RUDIMENTARY LOOP (goto)
@@ -18,7 +18,7 @@ void loops_menu(){
         3 = FOR LOOP
         4 = CASE STRUCTURE LESSON)";
 
-        cout << s_main_menu << endl;
+        cout << l_main_menu << endl;
         
         // user selection integer
         int dec_selection;
