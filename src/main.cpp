@@ -3,6 +3,7 @@
 #include "../include/declarations_menu.hpp"
 #include "../include/selections_menu.hpp"
 #include "../include/validthing.hpp"
+#include "../include/loops_menu.hpp"
 using namespace std; 
 
 /*VERSION: Alpha
@@ -27,7 +28,8 @@ int main () {
         SELECT LEARNING OBJECTIVE
         0 = EXIT PROGRAM
         1 = DECLARATIONS MENU
-        2 = SELECTIONS MENU)"; 
+        2 = SELECTIONS MENU
+        3 = LOOPS MENU)"; 
 
         // print main navigation menu
         cout << main_menu << endl << endl;
@@ -41,7 +43,7 @@ int main () {
         }
         // since each menu will have unique ranges, this line will need to be added into each menu selection
         // TODO REMEMBER TO UPDATE AS EACH MENU IS ADDED
-        if (user_selection < 0 || user_selection > 2){
+        if (user_selection < 0 || user_selection > 3){
             cout << "SELECTION OUT OF RANGE!\n" << endl;
             continue;
         }
@@ -56,6 +58,10 @@ int main () {
         if (user_selection == 2) {
             cout << "NAVIGATING TO SELECTIONS MENU\n" << endl;
             selections_menu();
+        if (user_selection == 3){
+            cout << "NAVIGATING TO LOOPS MENU" << endl;
+            loops_menu();
+        }
             
         }
         
