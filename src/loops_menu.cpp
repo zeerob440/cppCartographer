@@ -48,7 +48,7 @@ using namespace std;
         {
         cout << "CONTINUE TO PRIME GENERATOR.";
         abc();
-        generator_prime + 25;
+        generator_prime += 25;
         cout << "\n";
         // interestingly the ';' goes at the end of the while condition.
         } while (generator_prime < 100); {
