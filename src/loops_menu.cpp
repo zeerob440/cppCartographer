@@ -4,9 +4,69 @@
 #include "../include/abc.hpp"
 using namespace std; 
 
-void loops_menu() {
 
-    while(true) {
+
+    // child function of loops_menu()
+    void rude_loop() {
+
+        string r_loopl = R"(RUDIMENTARY LOOPS
+        rudimentary loops are C++ simplistic while loops. They allow the code to be parsed 
+        backward from a certain point. However, 'rude loops' should be used sparingly.
+        
+        SYNTAX:
+
+        labelName:
+
+            something you need to repeat.
+
+            goto labelName;
+
+        Start:
+
+        cout << jp_interface; 
+        string prompt;
+        getline(cin, prompt);
+
+        if (prompt != "quit"){
+            cout << "YOU DIDN'T SAY THE MAGIC WORD!";
+            goto Start;
+        }
+    
+        cout << "All systems offline..." << "\n";
+
+         Let's try it!)";
+
+        cout << r_loopl << "\n";
+        abc();
+        
+        string jp_interface = R"(
+        InGen Corp, 1993
+        Jurassic Park, System Security Interface
+        Input 'quit' to exit.
+        Ready
+        >>>)";
+
+        Start: // called a 'Label', can be named anything. 
+
+        cout << jp_interface; 
+        string prompt;
+        getline(cin, prompt);
+
+        if (prompt != "quit"){
+            cout << "YOU DIDN'T SAY THE MAGIC WORD!";
+            // goto keyword returns to the label. 
+            goto Start;
+        }
+    
+        cout << "All systems offline..." << "\n";
+
+        abc();
+
+        return;
+    }
+
+void loops_menu() {    
+    while (true) {
 
         cout << "WELCOME TO LOOPS!\n" << endl;
 
@@ -36,7 +96,7 @@ void loops_menu() {
             return;
         }
         if (dec_selection == 1 ){
-            //rude_loop();
+            rude_loop();
         }
         if (dec_selection == 2) {
             //do_while();
@@ -45,7 +105,8 @@ void loops_menu() {
             //for_loop();
         }    
         if (dec_selection == 4){
-            //range_for_loop();
+        //range_for_loop();
         }
     } 
 }
+
