@@ -13,7 +13,9 @@ using namespace std;
 
         SYNTAX: 
         do
-        {conditionStructure //executes at least once
+        {conditionStructure 
+        //executes at least once
+        // outputs etc goes in this block
         
         } while(loopCondition); // note ';' 
 
@@ -25,10 +27,9 @@ using namespace std;
         {
         cout << "CONTINUE TO PRIME GENERATOR.";
         abc();
-        generator_prime + 25;
-        cout << "\n";
-        } while (generator_prime < 100); {
-            cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
+        generator_prime += 25;
+        cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n";
+        } while (generator_prime < 100); {    
         }
         if (generator_prime == 100){
             generator_on = true;
@@ -46,18 +47,17 @@ using namespace std;
         int generator_prime = 0;
         do
         {
+        // outputs for the loop go in the do block.
         cout << "CONTINUE TO PRIME GENERATOR.";
         abc();
         generator_prime += 25;
-        cout << "\n";
+        cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
         // interestingly the ';' goes at the end of the while condition.
-        } while (generator_prime < 100); {
-            cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
-        }
+        } while (generator_prime < 100);
 
         if (generator_prime == 100){
             generator_on = true;
-            cout << "GENERATOR ON: " << generator_on << " at " 
+            cout << "GENERATOR ON:" << generator_on << " at " 
             << generator_prime << "%" << "\n";
         }
         cout << "THIS CONCLUDES THIS MODULE" << "\n";
