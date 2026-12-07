@@ -11,6 +11,8 @@ using namespace std;
         The DO WHILE Loop is a special C++ loop intended for use cases such that:
         EXACTLY 1 ITERATION OF THE LOOP MUST EXECUTE BEFORE TERMINATING.
 
+        DO WHILE loops are great for status indicators, fault detectors etc.
+
         SYNTAX: 
         do
         {conditionStructure 
@@ -48,7 +50,7 @@ using namespace std;
         do
         {
         // outputs for the loop go in the do block.
-        cout << "CONTINUE TO PRIME GENERATOR.";
+        cout << "CONTINUE TO PRIME GENERATOR." << "\n";
         abc();
         generator_prime += 25;
         cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
@@ -163,7 +165,7 @@ void loops_menu() {
             //for_loop();
         }    
         if (dec_selection == 4){
-        //range_for_loop();
+            //range_for_loop();
         }
     } 
 }
