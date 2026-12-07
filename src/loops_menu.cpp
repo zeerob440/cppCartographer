@@ -4,13 +4,71 @@
 #include "../include/abc.hpp"
 using namespace std; 
 
+    // child function of loops_menu()
+    void do_while() {
+        string dowhile = R"(DO WHILE LOOP
 
+        The DO WHILE Loop is a special C++ loop intended for use cases such that:
+        EXACTLY 1 ITERATION OF THE LOOP MUST EXECUTE BEFORE TERMINATING.
+
+        SYNTAX: 
+        do
+        {conditionStructure //executes at least once
+        
+        } while(loopCondition); // note ';' 
+
+        EXAMPLE:
+
+        bool generator_on = false;
+        int generator_prime = 0;
+        do
+        {
+        cout << "CONTINUE TO PRIME GENERATOR.";
+        abc();
+        generator_prime + 25;
+        cout << "\n";
+        } while (generator_prime < 100); {
+            cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
+        }
+        if (generator_prime == 100){
+            generator_on = true;
+            cout << "GENERATOR ON: " << generator_on << " at " 
+            << generator_prime << "%" << "\n";
+        }
+        
+        This code will prime the generator 4 times before activating the generator.
+        Let's try it!
+        )";
+        cout << dowhile << "\n";
+        abc();
+
+        bool generator_on = false;
+        int generator_prime = 0;
+        do
+        {
+        cout << "CONTINUE TO PRIME GENERATOR.";
+        abc();
+        generator_prime + 25;
+        cout << "\n";
+        // interestingly the ';' goes at the end of the while condition.
+        } while (generator_prime < 100); {
+            cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
+        }
+
+        if (generator_prime == 100){
+            generator_on = true;
+            cout << "GENERATOR ON: " << generator_on << " at " 
+            << generator_prime << "%" << "\n";
+        }
+        cout << "THIS CONCLUDES THIS MODULE" << "\n";
+        abc();
+    }
 
     // child function of loops_menu()
     void rude_loop() {
 
         string r_loopl = R"(RUDIMENTARY LOOPS
-        rudimentary loops are C++ simplistic while loops. They allow the code to be parsed 
+        Rudimentary loops are C++ simplistic while loops. They allow the code to be parsed 
         backward from a certain point. However, 'rude loops' should be used sparingly.
         
         SYNTAX:
@@ -38,13 +96,13 @@ using namespace std;
 
         cout << r_loopl << "\n";
         abc();
-        
+
         string jp_interface = R"(
         InGen Corp, 1993
         Jurassic Park, System Security Interface
         Input 'quit' to exit.
         Ready
-        >>>)";
+        >>> )";
 
         Start: // called a 'Label', can be named anything. 
 
@@ -53,7 +111,7 @@ using namespace std;
         getline(cin, prompt);
 
         if (prompt != "quit"){
-            cout << "YOU DIDN'T SAY THE MAGIC WORD!";
+            cout << "YOU DIDN'T SAY THE MAGIC WORD!" << "\n";
             // goto keyword returns to the label. 
             goto Start;
         }
@@ -99,7 +157,7 @@ void loops_menu() {
             rude_loop();
         }
         if (dec_selection == 2) {
-            //do_while();
+            do_while();
         }
         if (dec_selection == 3) {
             //for_loop();
