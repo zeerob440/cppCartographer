@@ -101,6 +101,7 @@ using namespace std;
             continue;
         }
         else {
+            // break and continue work in do/while loops
             break;
         }
         // interestingly the ';' goes at the end of the while condition.
