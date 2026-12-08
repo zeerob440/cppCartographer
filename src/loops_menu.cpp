@@ -50,10 +50,18 @@ using namespace std;
         do
         {
         // outputs for the loop go in the do block.
-        cout << "CONTINUE TO PRIME GENERATOR." << "\n";
-        abc();
-        generator_prime += 25;
-        cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
+        string prime_string;
+        cout << "ENTER 'P' TO PRIME GENERATOR, OTHERWISE PRESS ANY KEY." << "\n";
+        getline(cin, prime_string);
+        char prime_char = prime_string[0];
+        if (prime_char == 'P') {
+            generator_prime += 25;
+            cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
+            continue;
+        }
+        else {
+            break;
+        }
         // interestingly the ';' goes at the end of the while condition.
         } while (generator_prime < 100);
 
