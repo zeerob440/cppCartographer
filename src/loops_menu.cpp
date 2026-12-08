@@ -82,12 +82,12 @@ using namespace std;
         // if generator is primed and on
         if (generator_prime == 100){
             generator_on = true;
-            cout << " PRIMED AT: " << generator_prime << "% " 
+            cout << "PRIMED AT: " << generator_prime << "% " 
             << " GENERATOR ON:" << generator_on  << "\n";
         }
         // if generator is not primed.
         else {
-            cout << " PRIMED AT: " << generator_prime << "% " 
+            cout << "PRIMED AT: " << generator_prime << "% " 
             << " GENERATOR ON:" << generator_on  << "\n";
         }
         cout << "THIS CONCLUDES THIS MODULE" << "\n";
