@@ -70,6 +70,10 @@ using namespace std;
             cout << "GENERATOR ON:" << generator_on << " at " 
             << generator_prime << "%" << "\n";
         }
+        else{
+            cout << "GENERATOR ON:" << generator_on << " at " 
+            << generator_prime << "%" << "\n";
+        }
         cout << "THIS CONCLUDES THIS MODULE" << "\n";
         abc();
     }
