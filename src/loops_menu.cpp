@@ -4,6 +4,33 @@
 #include "../include/abc.hpp"
 using namespace std; 
 
+    // child function of loops menu
+    void for_loop() {
+        string fll = R"(FOR LOOPS
+        FOR LOOPS execute for a set number of iterations. They are useful for
+        iterating through collections. 
+        
+        SYNTAX:
+        for (int counterStart; loop_condition_here; +=counterVar){
+            doThing();
+        }
+        EXAMPLE:
+        for (int iteration = 0 ; iteration <= 3; ++iteration){
+            cout << iteration << endl;
+        }
+        This will output 0 - 3 on new lines
+
+        })";
+
+        cout << fll;
+        abc();
+        // cout 0 1 2 3 on new lines.
+        // incrementors are best expressed a prefixes and such that ++varName.
+        for (int iteration = 0 ; iteration <= 3; ++iteration){
+            cout << iteration << endl;
+        }
+    }
+
     // child function of loops_menu()
     void do_while() {
         string dowhile = R"(DO WHILE LOOP
@@ -190,7 +217,7 @@ void loops_menu() {
             do_while();
         }
         if (dec_selection == 3) {
-            //for_loop();
+            for_loop();
         }    
         if (dec_selection == 4){
             //range_for_loop();
