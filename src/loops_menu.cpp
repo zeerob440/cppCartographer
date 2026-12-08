@@ -22,29 +22,6 @@ using namespace std;
         } while(loopCondition); // note ';' 
 
         EXAMPLE:
-
-        bool generator_on = false;
-        int generator_prime = 0;
-        do
-        {
-        cout << "CONTINUE TO PRIME GENERATOR.";
-        abc();
-        generator_prime += 25;
-        cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n";
-        } while (generator_prime < 100); {    
-        }
-        if (generator_prime == 100){
-            generator_on = true;
-            cout << "GENERATOR ON: " << generator_on << " at " 
-            << generator_prime << "%" << "\n";
-        }
-        
-        This code will prime the generator 4 times before activating the generator.
-        Let's try it!
-        )";
-        cout << dowhile << "\n";
-        abc();
-
         bool generator_on = false;
         int generator_prime = 0;
         do
@@ -62,17 +39,56 @@ using namespace std;
         else {
             break;
         }
-        // interestingly the ';' goes at the end of the while condition.
         } while (generator_prime < 100);
 
         if (generator_prime == 100){
             generator_on = true;
-            cout << "GENERATOR ON:" << generator_on << " at " 
-            << generator_prime << "%" << "\n";
+            cout << " PRIMED AT: " << generator_prime << "% " 
+            << " GENERATOR ON:" << generator_on  << "\n";
         }
-        else{
-            cout << "GENERATOR ON:" << generator_on << " at " 
-            << generator_prime << "%" << "\n";
+        else {
+            cout << " PRIMED AT: " << generator_prime << "% " 
+            << " GENERATOR ON:" << generator_on  << "\n";
+        }
+        cout << "THIS CONCLUDES THIS MODULE" << "\n";
+       
+        
+        This code will prime the generator 4 times before activating the generator.
+        Let's try it!
+        )";
+        cout << dowhile << "\n";
+    
+        bool generator_on = false;
+        int generator_prime = 0;
+        do
+        {
+        // outputs for the loop go in the do block.
+        string prime_string;
+        cout << "ENTER 'P' TO PRIME GENERATOR, OTHERWISE PRESS ANY KEY." << "\n";
+        getline(cin, prime_string);
+        char prime_char = prime_string[0];
+        if (prime_char == 'P') {
+            // increments by 25 each time generator is primed.
+            generator_prime += 25;
+            cout << "GENERATOR PRIME POWER: " << generator_prime << "%" << "\n"; 
+            continue;
+        }
+        else {
+            break;
+        }
+        // interestingly the ';' goes at the end of the while condition.
+        } while (generator_prime < 100);
+
+        // if generator is primed and on
+        if (generator_prime == 100){
+            generator_on = true;
+            cout << " PRIMED AT: " << generator_prime << "% " 
+            << " GENERATOR ON:" << generator_on  << "\n";
+        }
+        // if generator is not primed.
+        else {
+            cout << " PRIMED AT: " << generator_prime << "% " 
+            << " GENERATOR ON:" << generator_on  << "\n";
         }
         cout << "THIS CONCLUDES THIS MODULE" << "\n";
         abc();
