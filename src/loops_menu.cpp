@@ -29,7 +29,7 @@ using namespace std;
         // cout 0 1 2 3 on new lines.
         // incrementors are best expressed a prefixes and such that ++varName.
         for (int iteration = 0 ; iteration <= 3; ++iteration){
-            cout << iteration << endl;
+            cout << iteration << "\n";
         }
         abc();
 
