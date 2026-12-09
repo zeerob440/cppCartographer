@@ -6,7 +6,9 @@ using namespace std;
 
     // child function of loops menu
     void for_loop() {
-        string fll = R"(FOR LOOPS
+        string fll = R"(
+        FOR LOOPS
+
         FOR LOOPS execute for a set number of iterations. They are useful for
         iterating through collections. 
         
@@ -29,6 +31,47 @@ using namespace std;
         for (int iteration = 0 ; iteration <= 3; ++iteration){
             cout << iteration << endl;
         }
+        abc();
+
+        string fll1 = R"(
+        ITERATING OVER A COLLECTION WITH FOR LOOP
+
+        FOR LOOPS are useful for iterating over collections such as maps, arrays, and vectors.
+
+        SYNTAX:
+
+        for (datatypeInCollection elementVar : collection name){
+            doStuff()}
+
+
+         string my_dogs[4] = {"Orion", "Buster", "Rico", "Mia"};
+        /*Cout
+        Orion
+        Buster
+        Rico
+        Mia*/
+        for (string dog : my_dogs){
+            cout << dog << "\n";
+        }
+
+        Let's run it.
+        )";
+
+        cout << fll1; 
+
+        abc();
+
+        string my_dogs[4] = {"Orion", "Buster", "Rico", "Mia"};
+        /*Cout
+        Orion
+        Buster
+        Rico
+        Mia*/
+        for (string dog : my_dogs){
+            cout << dog << "\n";
+        }
+
+        cout << "THIS CONCLUDES THIS LESSON" << "\n";
     }
 
     // child function of loops_menu()
@@ -162,6 +205,7 @@ using namespace std;
         Ready
         >>> )";
 
+        // enter loop here
         Start: // called a 'Label', can be named anything. 
 
         cout << jp_interface; 
