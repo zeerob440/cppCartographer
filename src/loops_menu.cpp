@@ -32,7 +32,8 @@ using namespace std;
         */
         for (auto element : my_doubles){
             cout << element << "\n";
-        Let's try it!)";
+        Let's try it!
+        )";
 
         cout << flsi << "\n"; 
 
