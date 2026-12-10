@@ -1,8 +1,64 @@
 #include <string>
 #include <iostream>
+#include <vector>
 #include "../include/validthing.hpp"
 #include "../include/abc.hpp"
-using namespace std; 
+using namespace std;
+
+    void for_loop_sans_it_expression() {
+        string flsi = R"(FOR LOOP SANS ITERATOR EXPRESSION
+        
+        FOR LOOPS do not require all three statements to be used. This can be useful for
+        filtering values in a collection in place. 
+
+        SYNTAX: for (datType iteration_var.begin(); iteration_var !=.end();){
+        doSomething}
+
+
+        vector <double> my_doubles = {2.2, 10.0, 4.5, 6.2, 3.14, 7.7};
+
+        for (auto iterator_var = my_doubles.begin(); iterator_var != my_doubles.end();) {
+            if (*iterator_var < 5.0){
+                iterator_var = my_doubles.erase(iterator_var);
+            }
+            else {++iterator_var;
+            }
+        /*cout
+        2.2
+        4.5 
+        3.14
+        */
+        for (auto element : my_doubles){
+            cout << element << "\n";
+        }
+        Let's try it!)";
+
+        cout << flsi; 
+
+        abc();
+
+        vector <double> my_doubles = {2.2, 10.0, 4.5, 6.2, 3.14, 7.7};
+
+        // set and iterator var in the loop header, iterate through collection
+        for (auto iterator_var = my_doubles.begin(); iterator_var != my_doubles.end();) {
+            // check if element is less than 5.0 by dereferencing iterator_var
+            if (*iterator_var < 5.0){
+                // if less than 5.0 erase the iterator var.
+                iterator_var = my_doubles.erase(iterator_var);
+            }
+            // otherwise advance one element
+            else {++iterator_var;
+            }
+        /*cout
+        2.2
+        4.5 
+        3.14
+        */
+        for (auto element : my_doubles){
+            cout << element << "\n";
+        }
+        }
+    }
 
     // child function of loops menu
     void for_loop() {
@@ -236,7 +292,7 @@ void loops_menu() {
         1 = RUDIMENTARY LOOP (goto)
         2 = DO WHILE LOOP
         3 = FOR LOOP
-        4 = CASE STRUCTURE LESSON)";
+        4 = FOR LOOP: FILTER (sans iterator statement))";
 
         cout << l_main_menu << endl;
         
@@ -265,7 +321,7 @@ void loops_menu() {
             for_loop();
         }    
         if (dec_selection == 4){
-            //range_for_loop();
+            for_loop_sans_it_expression();
         }
     } 
 }
