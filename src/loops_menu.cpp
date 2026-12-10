@@ -23,6 +23,8 @@ using namespace std;
             }
             else {++iterator_var;
             }
+
+        }
         /*cout
         2.2
         4.5 
@@ -30,7 +32,6 @@ using namespace std;
         */
         for (auto element : my_doubles){
             cout << element << "\n";
-        }
         Let's try it!)";
 
         cout << flsi << "\n"; 
@@ -49,6 +50,7 @@ using namespace std;
             // otherwise advance one element
             else {++iterator_var;
             }
+        }
         /*cout
         2.2
         4.5 
@@ -56,7 +58,6 @@ using namespace std;
         */
         for (auto element : my_doubles){
             cout << element << "\n";
-        }
         }
     }
 
