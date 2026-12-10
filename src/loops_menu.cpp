@@ -33,7 +33,7 @@ using namespace std;
         }
         Let's try it!)";
 
-        cout << flsi; 
+        cout << flsi << "\n"; 
 
         abc();
 
