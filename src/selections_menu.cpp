@@ -209,10 +209,12 @@ using namespace std;
     void case_lessons(){
 
         string casel = R"(
-        CASE STRUCTURES
+        CASE STRUCTURES SWITCH/CASE
         
         Case structures are useful selections that function similar to if/elif/else
         blocks. That is, only the true condition executes.
+
+        SWITCH/CASE CAN NOT ACCEPT String, float, or double args.
 
         case structures must have a 'break' in them to exit, otherwise the
         program will enter what is know as "FALLTHROUGH". 
@@ -228,11 +230,11 @@ using namespace std;
         
         SYNTAX:
         
-        switch (runTimeValue){
-        case caseCondition:
+        switch (anyVarNotStringFloatDouble){
+        case valueAssociatedWithAnyVarNotStringFloatDouble:
             doSomething();
             break;
-        case caseCondition:
+        case valueAssociatedWithAnyVarNotStringFloatDouble:
             break;
         default:
             worksLikeElse();

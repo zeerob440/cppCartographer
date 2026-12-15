@@ -16,6 +16,12 @@ Proudly Engineered by Zachary Roberts 14 NOV 2026
 
 "Were it so easy." - The Arbiter HALO 3"*/
 
+/*TODO
+ 1. add stl <format> lesson
+ 2. add stl <random> lesson
+ 3. add  structs lesson
+*/
+
 int main () {
 
     while(true) {
