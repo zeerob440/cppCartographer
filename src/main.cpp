@@ -4,6 +4,7 @@
 #include "../include/selections_menu.hpp"
 #include "../include/validthing.hpp"
 #include "../include/loops_menu.hpp"
+#include "../include/structs.hpp"
 using namespace std; 
 
 /*VERSION: Alpha
