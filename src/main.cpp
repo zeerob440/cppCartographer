@@ -35,7 +35,8 @@ int main () {
         0 = EXIT PROGRAM
         1 = DECLARATIONS MENU
         2 = SELECTIONS MENU
-        3 = LOOPS MENU)"; 
+        3 = LOOPS MENU
+        4 = STRUCTS MENU (CLASSES)"; 
 
         // print main navigation menu
         cout << main_menu << endl << endl;
@@ -49,7 +50,7 @@ int main () {
         }
         // since each menu will have unique ranges, this line will need to be added into each menu selection
         // TODO REMEMBER TO UPDATE AS EACH MENU IS ADDED
-        if (user_selection < 0 || user_selection > 3){
+        if (user_selection < 0 || user_selection > 4){
             cout << "SELECTION OUT OF RANGE!\n" << endl;
             continue;
         }
@@ -66,8 +67,12 @@ int main () {
             selections_menu();
         }
         if (user_selection == 3) {
-            cout << "NAVIGATING TO LOOPS MENU" << endl;
+            cout << "NAVIGATING TO LOOPS MENU\n" << endl;
             loops_menu();    
+        }
+        if (user_selection == 4){
+            cout << "NAVIGATING TO STRUCTS MENU\n" << endl;
+            structs_menu();
         }
         
     }
