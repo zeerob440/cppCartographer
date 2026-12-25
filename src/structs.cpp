@@ -5,7 +5,7 @@
 #include <format>
 using namespace std;
 
-    // used for struct lessons
+    // used for classtype lessons
      struct DinosaurPark{
 
         string name;
@@ -52,12 +52,29 @@ using namespace std;
         the attributes of a struct from outside of the STRUCT.
 
         CLASSES are private by default meaning attributes cannot be manipulated by 
-        code outside of the CLASS. 
+        code outside of the CLASS, attempted manipulation will result in a 
+        compile time error. 
 
         However, with the 'public' and 'private' keywords, this can modify the behavior of
         accessibility in both STRUCTS and CLASSES. 
 
         CLASS TYPE attributes and methods can be accessed with the dot operator.
+
+        SYNTAX: 
+
+        class or struct NamePascalCase {
+            datatype varName;
+            datatype2 varName2 = 2; 
+            void methodName(){
+             } 
+        }; //DON'T FORGET CLOSING ;
+
+        //declare an object
+
+        NamePascalCase NewObject;
+        NewObject.varName = 3
+        NewObject.varName2 = 3
+
          )";
          cout << class_t << "\n";
 
@@ -208,7 +225,6 @@ using namespace std;
 
 void structs_menu(){
 
-    
     while(true) {
        
       string struct_main_menu =  R"(SELECTIONS MENU
@@ -216,7 +232,7 @@ void structs_menu(){
         0 = EXIT TO MAIN
         1 = STRUCTS AND CLASSES OVERVIEW
         2 = STRUCTS
-        3 = ADD AS NEEDED
+        3 = STRUCTS: PUBLIC, PRIVATE, INHERITANCE
         4 = ADD AS NEEDED)";
         
         cout << struct_main_menu << "\n" << ">>> ";
