@@ -84,27 +84,26 @@ using namespace std;
             bool TricertopsPaddockOnline;
             bool TyrannosaursPaddockOnline;
 
+            // METHOD
             void welcomeTo(){
                 cout << "Welcome to " << name << "\n";
             }
-        };
+        }; // DO NOT FORGET TRAILING ; IN CLASS TYPES
 
-        string jp_status = format(R"(
-            Welcome to {}!
-            Utility Power On: {}
-            Security Systems On: {}
-            Gallinminus Paddock Online: {}
-            Perimeter Fence Online: {}
-            Brachiosaurus Paddock Online: {}
-            Tricertops Paddock Online: {}
-            T-Rex Paddock Online: {}
+        ACCESS ATTRIBUTES IN A CLASS WITH . OPERATOR
+        SUCH AS:
+        
+        JurassicPark.name; 
+        
+        couts "Welcome to Jurassic Park"
 
+       
             Let's report Jurassic Park's status!
         )";
 
         // instantiate JurassicPark object 
         DinosaurPark JurassicPark;
-        JurassicPark.name = "Jurassic Park!";
+        JurassicPark.name = "Jurassic Park";
         JurassicPark.utilityPowerOn = true;
         JurassicPark.securityOn = true;
         JurassicPark.gallinminusPaddockOnline = true;
@@ -129,10 +128,11 @@ using namespace std;
             JurassicPark.TyrannosaursPaddockOnline);
 
         // report "Jurassic Park Status"
-        cout << jp_status << "/n";
+        cout << struct_l << "\n";
         abc();
-
-         string struct_l2 = R"(
+        cout << jp_status << "\n";
+        
+        string struct_l2 = R"(
         But Remember, STRUCTS are PUBLIC BY DEFAULT, attributes can
         be changed by code outside the STRUCT!
 
@@ -149,13 +149,14 @@ using namespace std;
         
         Let's hack the system and steal dino embryos!)";
 
+        abc();
         cout << struct_l2 << "\n";
 
         abc();
-        /*
-        hack park!
-        
-        Hack park!
+    
+
+    /*
+    Hack park!
 
     Declares a pointer to a DinosaurPark object
     called hack_park.
@@ -176,12 +177,28 @@ using namespace std;
         hack_park->BrachiosaurusPaddockOnline = false;
         hack_park->TricertopsPaddockOnline = false;
         hack_park-> TyrannosaursPaddockOnline = false;
-
     }
-        */ 
+    */ 
         white_rbt_obj(&JurassicPark);
+
+            // formats are snapshots in time, they do not change if values change.
+        // therfore jp_status2 was declared.
+        string jp_status2 = format(R"(
+        Welcome to {}!
+        Utility Power On: {}
+        Security Systems On: {}
+        Gallinminus Paddock Online: {}
+        Perimeter Fence Online: {}
+        Brachiosaurus Paddock Online: {}
+        Tricertops Paddock Online: {}
+        T-Rex Paddock Online: {}
+            
+        )", JurassicPark.name, JurassicPark.utilityPowerOn, JurassicPark.securityOn, 
+            JurassicPark.gallinminusPaddockOnline, JurassicPark.reservePaddockOnline,
+            JurassicPark.BrachiosaurusPaddockOnline, JurassicPark.TricertopsPaddockOnline,
+            JurassicPark.TyrannosaursPaddockOnline);
         
-        cout << jp_status << "\n";
+        cout << jp_status2 << "\n";
 
         abc();
 
@@ -200,9 +217,7 @@ void structs_menu(){
         1 = STRUCTS AND CLASSES OVERVIEW
         2 = STRUCTS
         3 = ADD AS NEEDED
-        4 = ADD AS NEEDED)
-
-        >>>)";
+        4 = ADD AS NEEDED)";
         
         cout << struct_main_menu << "\n" << ">>> ";
         
