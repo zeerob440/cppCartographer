@@ -37,10 +37,10 @@ int main () {
         1 = DECLARATIONS MENU
         2 = SELECTIONS MENU
         3 = LOOPS MENU
-        4 = STRUCTS MENU (CLASSES)"; 
+        4 = CLASS TYPES MENU)"; 
 
         // print main navigation menu
-        cout << main_menu << endl << endl;
+        cout << main_menu << "\n" << ">>> ";
 
         // route navigation request
         int user_selection; 

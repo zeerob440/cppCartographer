@@ -2,29 +2,209 @@
 #include <string>
 #include "../include/abc.hpp"
 #include "../include/validthing.hpp"
+#include <format>
 using namespace std;
 
+    // used for struct lessons
+     struct DinosaurPark{
+
+        string name;
+        bool utilityPowerOn;
+        bool securityOn;
+        bool gallinminusPaddockOnline;
+        bool reservePaddockOnline;
+        bool BrachiosaurusPaddockOnline;
+        bool TricertopsPaddockOnline;
+        bool TyrannosaursPaddockOnline;
+
+        // declare a method 
+        void welcomeTo(){
+            cout << "Welcome to " << name << "\n";
+        }
+    }; // don't forget the closing ; after
+
+    /*
+    used to demonstrate declaring a pointer and that structs are
+    PUBLIC by default.
+    */
+    auto white_rbt_obj(DinosaurPark* hack_park){
+        hack_park->utilityPowerOn = false;
+        hack_park->securityOn = false;
+        hack_park->gallinminusPaddockOnline = false;
+        hack_park->reservePaddockOnline = false;
+        hack_park->BrachiosaurusPaddockOnline = false;
+        hack_park->TricertopsPaddockOnline = false;
+        hack_park-> TyrannosaursPaddockOnline = false;
+        
+    }
+       
     // child function of structs_menu
     void dec_struct(){
-        cout << "Struct declarations go here";
+        string class_t = R"()  
+        CLASS TYPE OVERVIEW
+        
+        The two most commonly used class types are STRUCT, and CLASS.
+
+        Both are declared in PascalCase, members of these structures are
+        declared in camelCase.
+
+        STRUCTS are public by default, meaning other code can manipulate
+        the attributes of a struct from outside of the STRUCT.
+
+        CLASSES are private by default meaning attributes cannot be manipulated by 
+        code outside of the CLASS. 
+
+        However, with the 'public' and 'private' keywords, this can modify the behavior of
+        accessibility in both STRUCTS and CLASSES. 
+
+        CLASS TYPE attributes and methods can be accessed with the dot operator.
+         )";
+         cout << class_t << "\n";
+
+        cout << "THIS CONCLUDES THIS MODULE" << "\n";
         abc();
+    }
+    // child function of structs_menu
+    void struct_lesson(){
+
+        string struct_l = R"(
+        STRUCTS
+
+        DinosaurPark will be the class we use for this lesson with the object 
+        JurassicPark:
+
+        struct DinosaurPark{
+
+            string name;
+            bool utilityPowerOn;
+            bool securityOn;
+            bool gallinminusPaddockOnline;
+            bool reservePaddockOnline;
+            bool BrachiosaurusPaddockOnline;
+            bool TricertopsPaddockOnline;
+            bool TyrannosaursPaddockOnline;
+
+            void welcomeTo(){
+                cout << "Welcome to " << name << "\n";
+            }
+        };
+
+        string jp_status = format(R"(
+            Welcome to {}!
+            Utility Power On: {}
+            Security Systems On: {}
+            Gallinminus Paddock Online: {}
+            Perimeter Fence Online: {}
+            Brachiosaurus Paddock Online: {}
+            Tricertops Paddock Online: {}
+            T-Rex Paddock Online: {}
+
+            Let's report Jurassic Park's status!
+        )";
+
+        // instantiate JurassicPark object 
+        DinosaurPark JurassicPark;
+        JurassicPark.name = "Jurassic Park!";
+        JurassicPark.utilityPowerOn = true;
+        JurassicPark.securityOn = true;
+        JurassicPark.gallinminusPaddockOnline = true;
+        JurassicPark.reservePaddockOnline = true;
+        JurassicPark.BrachiosaurusPaddockOnline = true;
+        JurassicPark.TricertopsPaddockOnline = true;
+        JurassicPark.TyrannosaursPaddockOnline = true;
+
+        string jp_status = format(R"(
+            Welcome to {}!
+            Utility Power On: {}
+            Security Systems On: {}
+            Gallinminus Paddock Online: {}
+            Perimeter Fence Online: {}
+            Brachiosaurus Paddock Online: {}
+            Tricertops Paddock Online: {}
+            T-Rex Paddock Online: {}
+            
+            )", JurassicPark.name, JurassicPark.utilityPowerOn, JurassicPark.securityOn, 
+            JurassicPark.gallinminusPaddockOnline, JurassicPark.reservePaddockOnline,
+            JurassicPark.BrachiosaurusPaddockOnline, JurassicPark.TricertopsPaddockOnline,
+            JurassicPark.TyrannosaursPaddockOnline);
+
+        // report "Jurassic Park Status"
+        cout << jp_status << "/n";
+        abc();
+
+         string struct_l2 = R"(
+        But Remember, STRUCTS are PUBLIC BY DEFAULT, attributes can
+        be changed by code outside the STRUCT!
+
+        auto white_rbt_obj(DinosaurPark* hack_park){
+        hack_park->utilityPowerOn = false;
+        hack_park->securityOn = false;
+        hack_park->gallinminusPaddockOnline = false;
+        hack_park->reservePaddockOnline = false;
+        hack_park->BrachiosaurusPaddockOnline = false;
+        hack_park->TricertopsPaddockOnline = false;
+        hack_park-> TricertopsPaddockOnline = false;
+
+        white_rbt_obj(&JurassicPark);
+        
+        Let's hack the system and steal dino embryos!)";
+
+        cout << struct_l2 << "\n";
+
+        abc();
+        /*
+        hack park!
+        
+        Hack park!
+
+    Declares a pointer to a DinosaurPark object
+    called hack_park.
+
+    Dereferences the pointer and modifies the
+    original object's data members using the
+    arrow operator (->).
+
+    JurassicPark is an instance of DinosaurPark.
+    When its memory address is passed to this
+    function, its systems are turned off!
+
+        auto white_rbt_obj(DinosaurPark* hack_park){
+        hack_park->utilityPowerOn = false;
+        hack_park->securityOn = false;
+        hack_park->gallinminusPaddockOnline = false;
+        hack_park->reservePaddockOnline = false;
+        hack_park->BrachiosaurusPaddockOnline = false;
+        hack_park->TricertopsPaddockOnline = false;
+        hack_park-> TyrannosaursPaddockOnline = false;
+
+    }
+        */ 
+        white_rbt_obj(&JurassicPark);
+        
+        cout << jp_status << "\n";
+
+        abc();
+
+        cout << "THIS CONCLUDES THIS LESSON." << "\n";
+
     }
 
 void structs_menu(){
 
+    
     while(true) {
        
       string struct_main_menu =  R"(SELECTIONS MENU
         SELECT A TOPIC FOR REVIEW
         0 = EXIT TO MAIN
-        1 = DECLARE STRUCTS
-        2 = ACCESS STRUCT OBJECTS
+        1 = STRUCTS AND CLASSES OVERVIEW
+        2 = STRUCTS
         3 = ADD AS NEEDED
         4 = ADD AS NEEDED)
 
         >>>)";
         
-        cout << struct_main_menu << endl;
+        cout << struct_main_menu << "\n" << ">>> ";
         
         int dec_selection;
 
@@ -43,7 +223,11 @@ void structs_menu(){
         if (dec_selection == 1 ){
             dec_struct();
         }
+        if (dec_selection == 2){
+            struct_lesson();
+        }
 
     }
 
+   
 }
