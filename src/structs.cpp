@@ -27,7 +27,7 @@ using namespace std;
     used to demonstrate declaring a pointer and that structs are
     PUBLIC by default.
     */
-    auto white_rbt_obj(DinosaurPark* hack_park){
+    void white_rbt_obj(DinosaurPark* hack_park){
         hack_park->utilityPowerOn = false;
         hack_park->securityOn = false;
         hack_park->gallinminusPaddockOnline = false;
@@ -92,7 +92,7 @@ using namespace std;
 
         ACCESS ATTRIBUTES IN A CLASS WITH . OPERATOR
         SUCH AS:
-        
+
         JurassicPark.name; 
         
         couts "Welcome to Jurassic Park"
@@ -136,7 +136,7 @@ using namespace std;
         But Remember, STRUCTS are PUBLIC BY DEFAULT, attributes can
         be changed by code outside the STRUCT!
 
-        auto white_rbt_obj(DinosaurPark* hack_park){
+        void white_rbt_obj(DinosaurPark* hack_park){
         hack_park->utilityPowerOn = false;
         hack_park->securityOn = false;
         hack_park->gallinminusPaddockOnline = false;
