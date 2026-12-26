@@ -5,7 +5,7 @@
 #include <format>
 using namespace std;
 
-    // used for classtype lessons
+    // global struct used for classtype lessons
      struct DinosaurPark{
 
         string name;
@@ -222,6 +222,129 @@ using namespace std;
         cout << "THIS CONCLUDES THIS LESSON." << "\n";
 
     }
+    // child function of structs_menu
+    void cpp_oop(){
+        string b_d_lesson = R"(
+        BASE AND DERIVED CLASS TYPES
+
+        I find C++ OOP far more intuitive than Python OOP, declaration and instantiation are far
+        less verbose, and execute orders of maginitude faster. 
+        
+        In C++:
+        Python SuperClass = Base Class 
+        Python SubClass = Derived Class inherits attributes from Base Class
+
+        SYNTAX
+        classType BaseClassName: DerivedClassName{
+        
+        private: // IF NEEDED
+            datatype var1;
+            datatype var2;
+        
+            public: // IF NEEDED
+            datatype method1(){
+            }
+        };// DON'T FORGET CLOSING ;
+        )";
+
+        cout << b_d_lesson << "\n";
+
+        abc();
+
+        string b_d_lesson2 = R"(
+        PUBLIC AND PRIVATE ATTRIBUTES
+        
+        In any class type declaration, attributes can be set to 'public:' or 'private'.
+        public attributes can be accessed by code outside of the class type, but private attribute
+        access cause compile time errors. The usecase for private attributes is to prevent class attributes from being
+        modified later in program developmanent process.
+
+        We will use this code as our example for this lesson.
+
+         struct ModernDinosaurPark: DinosaurPark{
+
+            // private, cannot be accessed by code outside the struct. if accessed compile time error.
+            // once "private:" is declared it cascades down, all attributes below will be private until "public:" is declared
+
+            private: 
+                bool raptorTrainingCenterOnline = true;
+
+            // "public:" cascades downwards as well"
+            public:
+                bool thermalSensorsOnline;
+                bool WiFiOnline;
+                //can access private values, denies there is a raptorTrainingFacility
+                bool publicKnowledge(){
+                if (raptorTrainingCenterOnline == true){
+                    return false;
+                }
+                else {return false;}
+            }    
+        };
+
+        Let's get Jurassic World's status and InGen's plausible deniability of the Raptor Training Center! 
+
+        )";
+
+        cout << b_d_lesson2 << endl; 
+
+        abc();
+
+        // inherits all public members for DinosaurPark
+        struct ModernDinosaurPark: DinosaurPark{
+
+            // private, cannot be accessed by code outside the struct. if accessed compile time error.
+            // once "private:" is declared it cascades down, all attributes below will be private until "public:" is declared 
+            private: 
+                bool raptorTrainingCenterOnline = true;
+            // "public:" cascades downwards as well"
+            public:
+                bool thermalSensorsOnline;
+                bool WiFiOnline;
+                //can access private values, denies there is a raptorTrainingFacility
+                bool publicKnowledge(){
+                if (raptorTrainingCenterOnline == true){
+                    return false;
+                }
+                else {return false;}
+            }
+               
+        };
+        // instantiate JurassicWorld object
+        ModernDinosaurPark JurassicWorld;
+        //base attributes DinosaurPark
+        JurassicWorld.name = "Jurassic World";
+        JurassicWorld.utilityPowerOn = true;
+        JurassicWorld.securityOn = true;
+        JurassicWorld.gallinminusPaddockOnline = true;
+        JurassicWorld.reservePaddockOnline = true;
+        JurassicWorld.BrachiosaurusPaddockOnline = true;
+        JurassicWorld.TricertopsPaddockOnline = true;
+        JurassicWorld.TyrannosaursPaddockOnline = true;
+
+        //derived attributes ModernDinosaurPArk
+        JurassicWorld.thermalSensorsOnline = true;
+        JurassicWorld.WiFiOnline = true;
+
+        cout << "Below attributes are from Base Class DinosaurPark" << "\n";
+        cout << JurassicWorld.name << endl;
+        cout << JurassicWorld.utilityPowerOn << endl;
+        cout << JurassicWorld.securityOn << endl;
+        cout << JurassicWorld.gallinminusPaddockOnline << endl;
+        cout << JurassicWorld.reservePaddockOnline << endl;
+        cout << JurassicWorld.BrachiosaurusPaddockOnline << endl;
+        cout << JurassicWorld.TricertopsPaddockOnline << endl;
+        cout << JurassicWorld.TyrannosaursPaddockOnline << "\n";
+        cout << "Below attributes are from Derived Class ModernDinosaurPark" << "\n";
+        cout << JurassicWorld.thermalSensorsOnline << endl;
+        cout << JurassicWorld.WiFiOnline << "\n";
+        cout << "Private value accessed by public function below" << "\n";
+        cout << "Of course it is " << JurassicWorld.publicKnowledge() << " that we train Velociraptors at "
+            << JurassicWorld.name << "!" << "\n;";
+
+        abc();
+    
+    }
 
 void structs_menu(){
 
@@ -230,9 +353,9 @@ void structs_menu(){
       string struct_main_menu =  R"(CLASS TYPE MENU
         SELECT A TOPIC FOR REVIEW
         0 = EXIT TO MAIN
-        1 = STRUCTS AND CLASSES OVERVIEW
-        2 = STRUCTS
-        3 = STRUCTS: PUBLIC, PRIVATE, INHERITANCE
+        1 = CLASS TYPE OVERVIEW
+        2 = STRUCTS AND CLASSES
+        3 = CLASS TYPE OOP: PUBLIC, PRIVATE, INHERITANCE
         4 = ADD AS NEEDED)";
         
         cout << struct_main_menu << "\n" << ">>> ";
@@ -256,6 +379,9 @@ void structs_menu(){
         }
         if (dec_selection == 2){
             struct_lesson();
+        }
+        if (dec_selection ==3){
+            cpp_oop();
         }
 
     }
