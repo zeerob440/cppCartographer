@@ -40,7 +40,7 @@ using namespace std;
        
     // child function of structs_menu
     void dec_struct(){
-        string class_t = R"()  
+        string class_t = R"(  
         CLASS TYPE OVERVIEW
         
         The two most commonly used class types are STRUCT, and CLASS.
@@ -227,7 +227,7 @@ void structs_menu(){
 
     while(true) {
        
-      string struct_main_menu =  R"(SELECTIONS MENU
+      string struct_main_menu =  R"(CLASS TYPE MENU
         SELECT A TOPIC FOR REVIEW
         0 = EXIT TO MAIN
         1 = STRUCTS AND CLASSES OVERVIEW
