@@ -340,7 +340,7 @@ using namespace std;
         cout << "Wi-Fi Online: " << JurassicWorld.WiFiOnline << "\n";
         cout << "Private value accessed by public function below" << "\n";
         cout << "Of course it is " << JurassicWorld.publicKnowledge() << " that we train Velociraptors at "
-            << JurassicWorld.name << "!" << "\n;";
+            << JurassicWorld.name << "!" << "\n";
 
         abc();
     
