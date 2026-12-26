@@ -342,8 +342,7 @@ using namespace std;
         cout << "Of course it is " << JurassicWorld.publicKnowledge() << " that we train Velociraptors at "
             << JurassicWorld.name << "!" << "\n";
 
-        abc();
-    
+        abc();  
     }
 
 void structs_menu(){

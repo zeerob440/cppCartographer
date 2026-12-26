@@ -20,7 +20,8 @@ Proudly Engineered by Zachary Roberts 14 NOV 2026
 /*TODO
  1. add stl <format> lesson
  2. add stl <random> lesson
- 3. add  structs lesson
+ 3. add type conversion lesson
+ 4. add pointer lesson 
 */
 
 int main () {
