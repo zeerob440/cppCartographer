@@ -235,7 +235,7 @@ using namespace std;
         Python SubClass = Derived Class inherits attributes from Base Class
 
         SYNTAX
-        classType BaseClassName: DerivedClassName{
+        classType DerivedClassName: BaseClassName{
         
         private: // IF NEEDED
             datatype var1;
@@ -327,17 +327,17 @@ using namespace std;
         JurassicWorld.WiFiOnline = true;
 
         cout << "Below attributes are from Base Class DinosaurPark" << "\n";
-        cout << JurassicWorld.name << endl;
-        cout << JurassicWorld.utilityPowerOn << endl;
-        cout << JurassicWorld.securityOn << endl;
-        cout << JurassicWorld.gallinminusPaddockOnline << endl;
-        cout << JurassicWorld.reservePaddockOnline << endl;
-        cout << JurassicWorld.BrachiosaurusPaddockOnline << endl;
-        cout << JurassicWorld.TricertopsPaddockOnline << endl;
-        cout << JurassicWorld.TyrannosaursPaddockOnline << "\n";
+        cout << "Welcome to " << JurassicWorld.name << "!" << endl;
+        cout << "Utility Power Online: " << JurassicWorld.utilityPowerOn << endl;
+        cout << "Security Online: " << JurassicWorld.securityOn << endl;
+        cout << "Galinminus PAddock Online: " << JurassicWorld.gallinminusPaddockOnline << endl;
+        cout << "Premiter Fence Online: " << JurassicWorld.reservePaddockOnline << endl;
+        cout << "Brachiosaurus Paddock Online: " << JurassicWorld.BrachiosaurusPaddockOnline << endl;
+        cout << "Trike Paddock Online: " << JurassicWorld.TricertopsPaddockOnline << endl;
+        cout << "T-Rex PAddock Online: " << JurassicWorld.TyrannosaursPaddockOnline << "\n";
         cout << "Below attributes are from Derived Class ModernDinosaurPark" << "\n";
-        cout << JurassicWorld.thermalSensorsOnline << endl;
-        cout << JurassicWorld.WiFiOnline << "\n";
+        cout << "Thermal Imaging Online: " << JurassicWorld.thermalSensorsOnline << endl;
+        cout << "Wi-Fi Online: " << JurassicWorld.WiFiOnline << "\n";
         cout << "Private value accessed by public function below" << "\n";
         cout << "Of course it is " << JurassicWorld.publicKnowledge() << " that we train Velociraptors at "
             << JurassicWorld.name << "!" << "\n;";
