@@ -12,11 +12,4 @@ add_executable(demo src/main.cpp
 	src/validthing.cpp
 )
 
-target_include_directories(demo PRIVATE include
-	declarations_menu.hpp
-	abc.hpp
-	loops_menu.hpp
-	selections_menu.hpp
-	structs.hpp
-	validthing.hpp
-)
+target_include_directories(demo PRIVATE include)
