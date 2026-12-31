@@ -355,7 +355,7 @@ void structs_menu(){
         1 = CLASS TYPE OVERVIEW
         2 = STRUCTS AND CLASSES
         3 = CLASS TYPE OOP: PUBLIC, PRIVATE, INHERITANCE
-        4 = ADD AS NEEDED)";
+        )";
         
         cout << struct_main_menu << "\n" << ">>> ";
         
@@ -366,7 +366,7 @@ void structs_menu(){
         }
         // since each menu will have unique ranges, this line will need to be added into each menu selection
         // TODO REMEMBER TO UPDATE AS EACH MENU IS ADDED
-        if (dec_selection < 0 || dec_selection > 4){
+        if (dec_selection < 0 || dec_selection > 3){
             cout << "SELECTION OUT OF RANGE!\n" << endl;
             continue;
         }

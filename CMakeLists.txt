@@ -10,6 +10,6 @@ add_executable(demo src/main.cpp
 	src/selections_menu.cpp
 	src/structs.cpp
 	src/validthing.cpp
-)
+	src/stls.cpp)
 
 target_include_directories(demo PRIVATE include)

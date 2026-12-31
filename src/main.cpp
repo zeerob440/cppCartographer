@@ -5,6 +5,7 @@
 #include "../include/validthing.hpp"
 #include "../include/loops_menu.hpp"
 #include "../include/structs.hpp"
+#include "../include/stls.hpp"
 using namespace std; 
 
 /*VERSION: Alpha
@@ -38,7 +39,8 @@ int main () {
         1 = DECLARATIONS MENU
         2 = SELECTIONS MENU
         3 = LOOPS MENU
-        4 = CLASS TYPES MENU)"; 
+        4 = CLASS TYPES MENU
+        5 = STANDARD TEMPLATE LIBRARIES MENU)"; 
 
         // print main navigation menu
         cout << main_menu << "\n" << ">>> ";
@@ -52,7 +54,7 @@ int main () {
         }
         // since each menu will have unique ranges, this line will need to be added into each menu selection
         // TODO REMEMBER TO UPDATE AS EACH MENU IS ADDED
-        if (user_selection < 0 || user_selection > 4){
+        if (user_selection < 0 || user_selection > 5){
             cout << "SELECTION OUT OF RANGE!\n" << endl;
             continue;
         }
@@ -75,6 +77,11 @@ int main () {
         if (user_selection == 4){
             cout << "NAVIGATING TO STRUCTS MENU\n" << endl;
             structs_menu();
+        }
+        if (user_selection == 5) {
+            cout << "NAVIGATING TO STL MENU\n" << endl;
+            stls_menu();
+
         }
         
     }
