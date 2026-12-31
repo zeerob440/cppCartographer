@@ -27,7 +27,7 @@ using namespace std;
     used to demonstrate declaring a pointer and that structs are
     PUBLIC by default.
     */
-    void white_rbt_obj(DinosaurPark* hack_park){
+   static void white_rbt_obj(DinosaurPark* hack_park){
         hack_park->utilityPowerOn = false;
         hack_park->securityOn = false;
         hack_park->gallinminusPaddockOnline = false;
@@ -39,7 +39,7 @@ using namespace std;
     }
        
     // child function of structs_menu
-    void dec_struct(){
+   static void dec_struct(){
         string class_t = R"(  
         CLASS TYPE OVERVIEW
         
@@ -82,7 +82,7 @@ using namespace std;
         abc();
     }
     // child function of structs_menu
-    void struct_lesson(){
+   static void struct_lesson(){
 
         string struct_l = R"(
         STRUCTS
@@ -223,7 +223,7 @@ using namespace std;
 
     }
     // child function of structs_menu
-    void cpp_oop(){
+    static void cpp_oop(){
         string b_d_lesson = R"(
         BASE AND DERIVED CLASS TYPES
 
@@ -373,17 +373,19 @@ void structs_menu(){
         if (dec_selection == 0){
             return;
         }
-        if (dec_selection == 1 ){
+        else if (dec_selection == 1 ){
             dec_struct();
         }
-        if (dec_selection == 2){
+        else if (dec_selection == 2){
             struct_lesson();
         }
-        if (dec_selection ==3){
+        else if (dec_selection ==3){
             cpp_oop();
         }
+        else { 
+            cout << "AN UNEXPECTED ERROR WAS HANDLED" << "\n";
+            continue; 
+        }
 
-    }
-
-   
+    }  
 }

@@ -5,7 +5,7 @@
 #include "../include/abc.hpp"
 using namespace std;
 
-    void for_loop_sans_it_expression() {
+    static void for_loop_sans_it_expression() {
         string flsi = R"(FOR LOOP SANS ITERATOR EXPRESSION
         
         FOR LOOPS do not require all three statements to be used. This can be useful for
@@ -63,7 +63,7 @@ using namespace std;
     }
 
     // child function of loops menu
-    void for_loop() {
+    static void for_loop() {
         string fll = R"(
         FOR LOOPS
 
@@ -133,7 +133,7 @@ using namespace std;
     }
 
     // child function of loops_menu()
-    void do_while() {
+    static void do_while() {
         string dowhile = R"(DO WHILE LOOP
 
         The DO WHILE Loop is a special C++ loop intended for use cases such that:
@@ -224,7 +224,7 @@ using namespace std;
     }
 
     // child function of loops_menu()
-    void rude_loop() {
+    static void rude_loop() {
 
         string r_loopl = R"(RUDIMENTARY LOOPS
         Rudimentary loops are C++ simplistic while loops. They allow the code to be parsed 
@@ -313,17 +313,20 @@ void loops_menu() {
         if (dec_selection == 0){
             return;
         }
-        if (dec_selection == 1 ){
+        else if (dec_selection == 1 ){
             rude_loop();
         }
-        if (dec_selection == 2) {
+        else if (dec_selection == 2) {
             do_while();
         }
-        if (dec_selection == 3) {
+        else if (dec_selection == 3) {
             for_loop();
         }    
-        if (dec_selection == 4){
+        else if (dec_selection == 4){
             for_loop_sans_it_expression();
+        }
+        else { cout << "AN UNEXPECTED ERROR WAS HANDLED" << "\n";
+            continue;
         }
     } 
 }

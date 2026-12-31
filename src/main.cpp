@@ -59,29 +59,32 @@ int main () {
             continue;
         }
         if (user_selection == 0) {
-            cout << "PROGRAM EXITED!" << endl; 
+            cout << "PROGRAM EXITED!" << endl;
             break;
         }
-        if (user_selection == 1) {
+        else if (user_selection == 1) {
             cout << "NAVIGATING TO DECLARATIONS MENU\n" << endl;
             declarations_menu();
         }
-        if (user_selection == 2) {
+        else if (user_selection == 2) {
             cout << "NAVIGATING TO SELECTIONS MENU\n" << endl;
             selections_menu();
         }
-        if (user_selection == 3) {
+        else if (user_selection == 3) {
             cout << "NAVIGATING TO LOOPS MENU\n" << endl;
-            loops_menu();    
+            loops_menu();
         }
-        if (user_selection == 4){
+        else if (user_selection == 4) {
             cout << "NAVIGATING TO STRUCTS MENU\n" << endl;
             structs_menu();
         }
-        if (user_selection == 5) {
+        else if (user_selection == 5) {
             cout << "NAVIGATING TO STL MENU\n" << endl;
             stls_menu();
-
+        }
+        else {
+            cout << "AN UNEXPECTED ERROR WAS HANDLED" << "\n";
+            continue;
         }
         
     }

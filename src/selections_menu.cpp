@@ -5,7 +5,7 @@
 using namespace std;
 
     // child function of selections menu.
-    void if_if(){
+    static void if_if(){
 
         string if_ifl = R"(
         IF_IF BLOCK AND POINTER LESSON
@@ -59,7 +59,7 @@ using namespace std;
         abc();
     }
 
-    void if_else(){
+    static void if_else(){
         string if_elsel = R"(
         IF_ELSE LESSON
         
@@ -108,7 +108,7 @@ using namespace std;
         abc();
     }
 
-    void if_elif_else() {
+    static void if_elif_else() {
 
         string if_elif_elsel = R"(
         IF ELSE IF ELSE WITH DEREFERENCE OPERATOR INTRO
@@ -128,7 +128,7 @@ using namespace std;
             DEREFERENCE OPERATOR * syntax *pointerVarName = &varname
 
             NOTE: pointers should always be declared as dataType *ptrName = nullptr;
-            pointers should be initialzed on declaration.
+            pointers should be initialized on declaration.
             an uninitialized pointer can cause undefined behavior
 
             returns a value stored in a referenced var memory address, works a bit like a cursor.
@@ -206,7 +206,7 @@ using namespace std;
     }
 
     // daughter function of selections_menu.
-    void case_lessons(){
+    static void case_lessons(){
 
         string casel = R"(
         CASE STRUCTURES SWITCH/CASE
@@ -341,21 +341,24 @@ void selections_menu() {
             cout << "SELECTION OUT OF RANGE!\n" << endl;
             continue;
         }
-        if (dec_selection == 0){
+        if (dec_selection == 0) {
             return;
         }
-        if (dec_selection == 1 ){
+        else if (dec_selection == 1) {
             if_if();
         }
-        if (dec_selection == 2) {
+        else if (dec_selection == 2) {
             if_else();
         }
-        if (dec_selection == 3) {
+        else if (dec_selection == 3) {
             if_elif_else();
-        }    
-        if (dec_selection == 4){
+        }
+        else if (dec_selection == 4) {
             case_lessons();
         }
-    }
-  
+        else {
+            cout << "AN UNEXPECTED ERROR WAS HANDLED" << "\n";
+                continue;
+        }
+    }  
 }

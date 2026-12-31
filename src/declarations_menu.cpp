@@ -10,7 +10,7 @@ using namespace std;
 // TODO: add tuples lesson
 
     // basic datatype lesson, daughter function of declarations menu
-    void basic_datatypes() {
+   static void basic_datatypes() {
         cout << "C++ BASIC DATATYPES\n";
 
         string datatype1 = R"(
@@ -170,7 +170,7 @@ using namespace std;
     }
     // lesson for collections datatypes
     // daughter function of selections_menu()
-    void datatype_collections_array() {
+    static void datatype_collections_array() {
         cout << "COLLECTION DATATYPE ARRAY\n";
 
         string collesson1 = R"(
@@ -242,7 +242,7 @@ using namespace std;
     }
     // contains vector lessons
     // child function of declarations_menu()
-    void cdatatype_vector() {
+    static void cdatatype_vector() {
         string veclesson = R"(
         VECTORS
         
@@ -476,7 +476,7 @@ using namespace std;
 
     // contains map lessons
     // child function of declarations menu.
-    void map_lessons(){
+    static void map_lessons(){
 
         string mapl1 = R"(
         MAPS
@@ -872,20 +872,24 @@ void declarations_menu() {
             cout << "SELECTION OUT OF RANGE!\n" << endl;
             continue;
         }
-        if (dec_selection == 0){
+        if (dec_selection == 0) {
             return;
         }
-        if (dec_selection == 1 ){
+        else if (dec_selection == 1) {
             basic_datatypes();
         }
-        if (dec_selection == 2) {
+        else if (dec_selection == 2) {
             datatype_collections_array();
         }
-        if (dec_selection == 3) {
+        else if (dec_selection == 3) {
             cdatatype_vector();
-        }    
-        if (dec_selection == 4){
+        }
+        else if (dec_selection == 4) {
             map_lessons();
+        }
+        else {
+            cout << "AN UNEXPECTED ERROR WAS HANDLED" << "\n";
+                continue;
         }
     }
 }
