@@ -41,6 +41,57 @@ using namespace std;
         cout << gen() << "\n";
 
         abc();
+        string rand_less1 = R"(
+    GENERATING A RANDOM RANGE
+    
+    Generating a random range has some tricky syntax but it is not too bad.
+    remember distributions are start and end inclusive unlike Python.
+
+    SYNTAX:
+    1. Declare a random seed device.
+        random_device seedName;
+    2. Declare a mt19937 object, invoke the random seed var inside.
+        mt19937 generatorName(seedName());
+    3. Declare uniform_int_distribution 
+        uniform_int_distribution <int> distribObjectName(intXStart, intYStop);
+    4. Store result in int var, invoke distribution object with generator inside
+        int result = distribObjectName(generatorName());
+
+        random_device seed;
+        mt19937 generate_seed(seed());
+        uniform_int_distribution <int> one_a_cent(1, 100);
+        int result_int = one_a_cent(generate_seed)
+
+    This will produce a number between 1 and 100!
+    
+    Let's run it!
+        
+    )";
+
+        cout << rand_less1;
+     
+        while (true) {
+            cout << "ENTER 'c' TO GENRERATE OR 'x' TO EXIT." << "\n" << ">>>";
+            string string_cont;
+            getline(cin, string_cont);
+            char cont = string_cont[0];
+
+            if (cont == 'c') {
+                random_device seed;
+                mt19937 generate_seed(seed());
+                uniform_int_distribution <int> one_a_cent(1, 100);
+                int result_int = one_a_cent(generate_seed);
+                cout << "Random int between 1 and 100 is: " << result_int << endl << "\n";
+            }
+            else if (cont == 'x') {
+                break;
+            }
+            else { 
+                cout << "ENTER 'c' OR 'x'!" << endl << "\n";
+                continue;
+            }
+        }
+
     }
 
 void stls_menu() {
