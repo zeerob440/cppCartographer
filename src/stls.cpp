@@ -2,11 +2,45 @@
 #include <iostream>
 #include <random>
 #include "../include/abc.hpp"
+#include <string>
 using namespace std; 
     
-    // daughter function of stl_menu()
+    // helper function of stl_menu()
     static void stl_random() {
-        cout << "random stl lesson goes here." << endl;
+        string rand_less = R"(
+    RANDOM STL
+    
+    It is a foundational function in any programming language to generate
+    random integers and floats. The <random> stl provides this infrastructure 
+    for C++. Unlike Python, C++ random generation creates a random unsigned integer
+    instead of a float. 
+    
+    GENERATING RANDOM NUMBERS
+    1. Declare a random seed device.
+    2. Declare a mt19937 object, invoke the random seed var inside.
+    3. Invoke the mt19937 object.
+
+    SYNTAX
+        random_device rand;
+        
+        mt19937 gen(rand());
+        
+        cout << gen() << "\n";
+    
+    Let's try it. 
+    )";
+        cout << rand_less << "\n";
+
+        abc();
+
+        // declare random device to obtain a seed value from.
+        random_device rand;
+        // use data from rand to generate random unsigned integer
+        mt19937 gen(rand());
+        // invoke the object to output a random int. 
+        cout << gen() << "\n";
+
+        abc();
     }
 
 void stls_menu() {

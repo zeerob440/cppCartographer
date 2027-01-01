@@ -4,7 +4,7 @@
 #include "../include/validthing.hpp"
 using namespace std;
 
-    // child function of selections menu.
+    // helper function of selections_menu()
     static void if_if(){
 
         string if_ifl = R"(
@@ -58,7 +58,7 @@ using namespace std;
 
         abc();
     }
-
+    // helper function of selections_menu()
     static void if_else(){
         string if_elsel = R"(
         IF_ELSE LESSON
@@ -107,7 +107,7 @@ using namespace std;
 
         abc();
     }
-
+    // helper function of selections_menu()
     static void if_elif_else() {
 
         string if_elif_elsel = R"(
@@ -205,7 +205,7 @@ using namespace std;
         cout << "THIS CONCLUDES THIS MODULE" << endl << "\n";
     }
 
-    // daughter function of selections_menu.
+    // helper function of selections_menu()
     static void case_lessons(){
 
         string casel = R"(

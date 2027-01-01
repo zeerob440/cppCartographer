@@ -4,7 +4,7 @@
 #include "../include/validthing.hpp"
 #include "../include/abc.hpp"
 using namespace std;
-
+    // helper fucntion for selections_menu()
     static void for_loop_sans_it_expression() {
         string flsi = R"(FOR LOOP SANS ITERATOR EXPRESSION
         
@@ -62,7 +62,7 @@ using namespace std;
         }
     }
 
-    // child function of loops menu
+    // helper fucntion for selections_menu()
     static void for_loop() {
         string fll = R"(
         FOR LOOPS
@@ -132,7 +132,7 @@ using namespace std;
         cout << "THIS CONCLUDES THIS LESSON" << "\n";
     }
 
-    // child function of loops_menu()
+    // helper fucntion for selections_menu()
     static void do_while() {
         string dowhile = R"(DO WHILE LOOP
 
@@ -223,7 +223,7 @@ using namespace std;
         abc();
     }
 
-    // child function of loops_menu()
+    // helper fucntion for selections_menu()
     static void rude_loop() {
 
         string r_loopl = R"(RUDIMENTARY LOOPS
@@ -282,7 +282,7 @@ using namespace std;
 
         return;
     }
-
+// submenu for loops lessons
 void loops_menu() {    
     while (true) {
 

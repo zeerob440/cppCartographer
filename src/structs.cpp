@@ -38,7 +38,7 @@ using namespace std;
         
     }
        
-    // child function of structs_menu
+    // helper function of structs_menu()
    static void dec_struct(){
         string class_t = R"(  
         CLASS TYPE OVERVIEW
@@ -81,7 +81,7 @@ using namespace std;
         cout << "THIS CONCLUDES THIS MODULE" << "\n";
         abc();
     }
-    // child function of structs_menu
+    // helper function of structs_menu()
    static void struct_lesson(){
 
         string struct_l = R"(
@@ -222,7 +222,7 @@ using namespace std;
         cout << "THIS CONCLUDES THIS LESSON." << "\n";
 
     }
-    // child function of structs_menu
+    // helper function of structs_menu()
     static void cpp_oop(){
         string b_d_lesson = R"(
         BASE AND DERIVED CLASS TYPES

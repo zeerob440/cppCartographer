@@ -9,7 +9,7 @@ using namespace std;
 
 // TODO: add tuples lesson
 
-    // basic datatype lesson, daughter function of declarations menu
+    // helper fucntion for declarations_menu()
    static void basic_datatypes() {
         cout << "C++ BASIC DATATYPES\n";
 
@@ -169,7 +169,7 @@ using namespace std;
         abc();
     }
     // lesson for collections datatypes
-    // daughter function of selections_menu()
+    // helper fucntion for declarations_menu()
     static void datatype_collections_array() {
         cout << "COLLECTION DATATYPE ARRAY\n";
 
@@ -241,7 +241,7 @@ using namespace std;
         abc();
     }
     // contains vector lessons
-    // child function of declarations_menu()
+    // helper fucntion for declarations_menu()
     static void cdatatype_vector() {
         string veclesson = R"(
         VECTORS
@@ -475,7 +475,7 @@ using namespace std;
     }
 
     // contains map lessons
-    // child function of declarations menu.
+    // helper fucntion for declarations_menu()
     static void map_lessons(){
 
         string mapl1 = R"(
